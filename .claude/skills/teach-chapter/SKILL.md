@@ -5,7 +5,7 @@ description: Run an interactive lesson on one book chapter, one idea at a time, 
 
 # Teach a chapter
 
-1. Find the chapter folder in `chapters/`. If the reader didn't name one, take the next step from `progress/learner-progress.md`.
+1. Find the chapter folder (`Chapter01`, `Chapter02`, ...). If the reader didn't name one, take the next step from `progress/learner-progress.md`.
 2. Read the folder's `README.md`. Its "Key ideas" list is the lesson order.
 3. Use the reader's learning style from the progress file.
 4. For each key idea: explain it in 150 words or fewer, tie it to the running example (the translation widget in chapter 1) and to the reader's role, then ask one question that checks they can apply it. Move on only when they can.

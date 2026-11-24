@@ -1,34 +1,55 @@
-# Forward Deployed Engineering: the book's companion
+# [[BOOK TITLE]]
 
-Templates, worked samples, exercises and a built-in tutor for each chapter of *[[BOOK TITLE]]* (Packt). It's free, and nothing here is locked. You don't need to buy anything else to work through the book.
+<a href="[[PACKT BOOK URL]]"><img src="[[COVER IMAGE URL]]" alt="[[BOOK TITLE]]" height="256px" align="right"></a>
 
-## Three ways to use it
+This is the code repository for [[[BOOK TITLE]]]([[PACKT BOOK URL]]), published by Packt.
 
-1. **Read it on GitHub.** Each chapter has a folder under [`chapters/`](chapters/). Start with that folder's `README.md`.
-2. **Learn with Claude Code.** Clone the repo, open it in Claude Code and type `/companion`. It asks how you like to learn, then teaches a chapter one idea at a time, quizzes you, or walks you through the exercises. It keeps track of where you are in `progress/learner-progress.md`.
-3. **Use another coding agent.** Codex, Cursor and others read [`AGENTS.md`](AGENTS.md), which gives them the same tutor instructions.
+**[[BOOK SUBTITLE]]**
+
+## What is this book about?
+
+A demo takes an afternoon. Getting the same AI system to work inside a real customer's data, permissions, workflows and politics takes a different kind of engineer. This book teaches forward deployed engineering: owning the customer's outcome, designing AI systems for production, building agent harnesses, and running inference you can afford and defend.
+
+This book covers the following exciting features:
+* Run customer discovery that changes what gets built, and turn vague outcomes into testable requirements
+* Design AI systems around invariants, permissions and failure, not around a model
+* Build an agent harness where the model proposes and the system authorizes
+* Choose between hosted and self-hosted inference, route between models and switch them safely
+* Lead decisions you don't own, and pass FDE interviews
+
+## Instructions and Navigations
+
+All of the material is organized into folders by chapter. For example, `Chapter01`.
+
+Each chapter folder has:
+* `README.md`: the chapter's key ideas and the files that go with it
+* `templates/`: blank templates used in the chapter
+* `exercises.md` and `quiz.md`: the end-of-chapter practice, with answer notes hidden until you try
+* Code and notebooks, in the chapters that have them
+
+Chapter 1 has no code. It has the discovery brief, problem-ownership record and requirements templates, a completed sample discovery brief for the translation widget, and three practice prompts.
+
+### Learn with a tutor (optional)
+
+The repository is also set up as a tutor. Clone it, open it in [Claude Code](https://claude.com/claude-code) and type `/companion`. It asks how you like to learn, then teaches a chapter one idea at a time, quizzes you, or walks you through the exercises, and keeps track of where you are. Codex, Cursor and other coding agents read [`AGENTS.md`](AGENTS.md) and behave the same way. You don't need any of this to use the book; every file reads fine on GitHub.
 
 ```bash
-git clone [[REPO URL]]
-cd fde-book-companion
+git clone https://github.com/PacktPublishing/[[REPO NAME]].git
+cd [[REPO NAME]]
 claude          # then type /companion
 ```
 
-## Chapters
+### Software and hardware list
 
-| Chapter | Folder | What's in it |
+| Chapter | Software required | OS required |
 |---|---|---|
-| 1. Think Like a Forward Deployed Engineer | [`chapters/ch01`](chapters/ch01/) | Discovery brief, problem-ownership record and requirements templates; a completed sample brief; interview practice prompts |
-| 2. Design AI Systems for Production | coming soon | |
-| 3. Build the Agent Harness | coming soon | |
-| 4. Engineer the Inference Layer | coming soon | |
+| 1 | None (a Markdown editor for the templates; Claude Code or another coding agent is optional) | Windows, macOS or Linux |
+| 2-4 | [[Filled in as chapters are added]] | |
 
-New chapters land here as the book progresses. Watch the repo to get notified.
+### Errata
 
-## Found a mistake?
+Corrections and changes since printing (renamed models, changed CLI flags and similar) are listed in [`UPDATES.md`](UPDATES.md). To report one, open an issue.
 
-Open an issue. Errata, updated model names and anything that has changed since printing are tracked in [`UPDATES.md`](UPDATES.md).
+## Get to Know the Author
 
-## Who made this
-
-I'm Hamza Farooq. I run [Traversaal.ai](https://traversaal.ai), a forward deployed engineering company: we embed with customers and build production AI systems with them. This repo is how I'd want to learn from the book myself. If your team ever needs that kind of help, Traversaal is where to find us. I also write about the gap between AI demos and production at [The Production Gap](https://boringbot.substack.com), which is free.
+**Hamza Farooq** is the founder and CEO of [Traversaal.ai](https://traversaal.ai), a forward deployed engineering company that embeds with enterprise customers to build production AI systems. He was previously a senior research manager at Google and Walmart Labs, and teaches at Stanford, UCLA and the University of Minnesota. He writes about the gap between AI demos and production at [The Production Gap](https://boringbot.substack.com).
