@@ -14,9 +14,8 @@
 | Chapter | Status | Notes / weak spots |
 |---|---|---|
 | 1. Think Like a Forward Deployed Engineer | not started | |
-| 2. Design AI Systems for Production | not available yet | |
-| 3. Build the Agent Harness | not available yet | |
-| 4. Engineer the Inference Layer | not available yet | |
+| 2. Tame the Harness You Already Have | not started | |
+| 3. Building Your First AI Agent from Scratch | not started | |
 
 Status: not started · in progress · completed · needs review
 

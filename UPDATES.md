@@ -1,5 +1,3 @@
 # Updates and errata
 
-Changes since the book went to print, newest first.
-
-- No entries yet.
+- Added the Chapter 2 spec examples and Chapter 3 offline Cloud11 replay.
