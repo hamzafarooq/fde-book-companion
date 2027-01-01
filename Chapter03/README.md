@@ -21,6 +21,10 @@ On Windows use `py -3` instead of `python3`. Both commands use only the Python s
 
 The results are scripted so you can reproduce each decision. The lookups use local fixtures, including a simulated public search. The examples print fictional data and share a call log within one process. Use them for learning only. They do not measure live model performance.
 
-The book's separate [router and ReAct notebooks](https://github.com/hamzafarooq/multi-agent-course/tree/main/FDE-03-assignments) use a calculator in place of the expense tool. Live calls may incur charges. Review each notebook's setup before running it.
+## Router and ReAct notebooks
+
+Start with [Python](ReAct_vs_Router_1_Python.ipynb) and repeat the experiment with [Google ADK](ReAct_vs_Router_2_ADK.ipynb). These labs use a simplified hotel policy and a calculator. Compare the tools each agent calls before it answers. Then return to the pilot and ask what evidence you need to explain the rejection.
+
+Use fictional data. The notebooks call external services and trace prompts and tool results in Phoenix. Review the setup and potential API charges before running them. Keep keys in environment variables or Colab Secrets.
 
 Try the [exercises](exercises.md) and [quiz](quiz.md).
